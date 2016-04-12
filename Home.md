@@ -1,6 +1,6 @@
 | Configuration | 91 GeV | 200 GeV | 360 GeV | 500 GeV | Comments |
 | --- | --- | --- | --- | --- | --- |
 | No plugin, no HCAL truncation | 4.14227 | 3.33292 | 3.12054 | 3.25568 |  |
-| CleanClusters, ScaleHotHadrons, No HCal cell truncation | 3.8675 | 3.18535 | 3.07789 | 3.22187 |  |
-| CleanClusters, ScaleHotHadrons, *HCal cell truncation* | 3.7867 | 2.96877 | 2.97832 | 3.05657 | REF - best achieved |
+| CleanClusters, ScaleHotHadrons, \ No HCal cell truncation | 3.8675 | 3.18535 | 3.07789 | 3.22187 |  |
+| CleanClusters, ScaleHotHadrons, \ HCal cell truncation | 3.7867 | 2.96877 | 2.97832 | 3.05657 | REF - best achieved |
 |  |  |  |  |  |
