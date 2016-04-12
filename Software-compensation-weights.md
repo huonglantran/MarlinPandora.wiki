@@ -1,0 +1,2 @@
+The software compensation energy correction currently implemented in Pandora uses the local software compensation techniques, which means correcting for individual hit energy inside hadronic showers with different weight according to its energy density. 
+The motivation for such a method is because typical hadronic showers compose of two different components: hadronic and electromagnetic sub-showers. 
