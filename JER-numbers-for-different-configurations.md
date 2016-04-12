@@ -4,7 +4,8 @@
 | **(1)** CleanClusters, ScaleHotHadrons, **No** HCal cell truncation | 3.8675 | 3.18535 | 3.07789 | 3.22187 |  |
 | **(2)** CleanClusters, ScaleHotHadrons, **With** HCal cell truncation (Steve's numbers) | 3.7867 (3.76878) | 2.96877 (2.97645) | 2.97832 (2.87917) | 3.05657 (3.01961) | **Ref. - best achieved.** Hcal cell truncation calib constants. |
 | **(3)** Software compensation (only for charged cluster in reclustering) | | | | | Same calib constant as for **(1)**|
-| **(4a)** Software compensation (for all clusters in reclustering), cellvolume=0.3x0.3x0.265 in both SC weight determination and energy plug-in | 4.1075 | 3.22146 | 3.03685 | 3.08382 | Same calib constant as for **(1)** |
+| **(4a)** Software compensation (for all clusters in reclustering) | 4.1075 | 3.22146 | 3.03685 | 3.08382 | Same calib constant as for **(1)** |
+| cellvolume=0.3x0.3x0.265 in both SC weight determination and energy plug-in |
 | **(4)** Software compensation (for all clusters in reclustering), cellvolume=0.3x0.3x0.265 in SC weight determination and cellvolume=CellSize0xCellSize1x0.265 in energy plug-in | 4.2292 | 3.36868 | 3.21554 | 3.22996 | Same calib constant as for **(1)** |
 | **(5)** Software compensation (only for charged cluster inreclustering, neutral PFOs at the end) | | | | | Same calib constant as for **(1)** |
 | **(6)** Software compensation (only for charged cluster **with energy>10 GeV** in reclustering, neutral PFOs at the end) | 4.0658 | 3.07628 | 2.84607 | 2.93315 | Run previously, might have to double check |
