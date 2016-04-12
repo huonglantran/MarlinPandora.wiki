@@ -15,3 +15,5 @@
 *Conf (3a): cellvolume=0.3x0.3x0.265 in both SC weight determination and energy plug-in 
 
 **Conf (3) and (4) and (5):  cellvolume=0.3x0.3x0.265 in SC weight determination and cellvolume=CellSize0xCellSize1x0.265 in energy plug-in
+
+*** Until now the weights are determined with normal configuration, which means using CleanClusters and ScaleHotHadrons --> Bad! 
