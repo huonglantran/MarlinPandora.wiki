@@ -5,5 +5,9 @@ The electromagnetic sub-showers are detected instantaneously via energy loss of 
 
 One can achieve compensation by modifying the design of the calorimeter or performing a software compensation offline. 
 
-$E_{SC}$ = $\sum_{hits} E_{ECAL}$
+The core of this method is the definition of weights for different hit energy densities. These weights are determined using a set of single hadron samples from 10 GeV to 95 GeV. The samples are generated from interaction point and only events with one cluster fully contained in ECAL and HCAL (no muon hit) are selected. 
+
+
+
+
 
