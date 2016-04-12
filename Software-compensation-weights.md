@@ -5,7 +5,5 @@ The electromagnetic sub-showers are detected instantaneously via energy loss of 
 
 One can achieve compensation by modifying the design of the calorimeter or performing a software compensation offline. 
 
-\begin{foo}
 $E_{SC} = \sum_{hits} E_{ECAL}$
-\end{foo}
 
