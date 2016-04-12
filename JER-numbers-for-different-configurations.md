@@ -10,7 +10,7 @@
 | **(6)** Software compensation (only for charged cluster **with energy>10 GeV** in reclustering, neutral PFOs at the end) | 4.0658 | 3.07628 | 2.84607 | 2.93315 | Run previously, might have to double check |
 |  |  |  |  |  |  |
 
-**Remarks:** 
+** *Remarks:** 
 
 Conf4a: cellvolume=0.3x0.3x0.265 in both SC weight determination and energy plug-in 
 
