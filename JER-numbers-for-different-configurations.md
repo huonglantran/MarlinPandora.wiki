@@ -5,4 +5,5 @@
 | **(2)** CleanClusters, ScaleHotHadrons, **With** HCal cell truncation | 3.7867 | 2.96877 | 2.97832 | 3.05657 | **Ref. - best achieved.** Hcal cell truncation calib constants. |
 | **(3)** Software compensation (only for charged cluster in reclustering) |  |  |  |  | Same calib constant as for **(1)** |
 | **(4)** Software compensation (for all clusters in reclustering) |  |  |  |  | Same calib constant as for **(1)** |
+| **(5)** Software compensation (only for charged cluster in reclustering, neutral PFOs at the end) | 4.0658 | 3.07628 | 2.84607 | 2.93315 |  |
 |  |  |  |  |  |  |
