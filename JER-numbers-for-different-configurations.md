@@ -6,5 +6,5 @@
 | **(3)** Software compensation (only for charged cluster in reclustering) | 4.14056 | 3.25208 | 3.02554 | 3.11682 | Same calib constant as for **(1)** |
 | **(4)** Software compensation (for all clusters in reclustering) | 4.054 | 3.21115 | 3.06533 | 3.09738 | Same calib constant as for **(1)** |
 | **(5)** Software compensation (only for charged cluster inreclustering, neutral PFOs at the end) | | | | |  |
-| **(6)** Software compensation (only for charged cluster **with energy>10 GeV** in reclustering, neutral PFOs at the end) | 4.0658 | 3.07628 | 2.84607 | 2.93315 |  |
+| **(6)** Software compensation (only for charged cluster **with energy>10 GeV** in reclustering, neutral PFOs at the end) | 4.0658 | 3.07628 | 2.84607 | 2.93315 | Run previously, might have to double check |
 |  |  |  |  |  |  |
