@@ -7,5 +7,5 @@ Here are updated JER numbers when using:
 | --- | --- | --- | --- | --- | --- |
 | **(0)** No plugin, no HCAL truncation | 4.14227 | 3.33292 | 3.12054 | 3.25568 |  |
 | **(1)** CleanClusters, ScaleHotHadrons, **No** HCal cell truncation | 3.8675 | 3.18535 | 3.07789 | 3.22187 |  |
-| **(2)** CleanClusters, ScaleHotHadrons, **With** HCal cell truncation (Steve's numbers) | 3.7867 (3.76878) | 2.96877 (2.97645) | 2.97832 (2.87917) | 3.05657 (3.01961) | **Ref. - best achieved.** Hcal cell truncation calib constants. |
+| **(2)** CleanClusters, ScaleHotHadrons, **With** HCal cell truncation *(Steve's numbers)* | 3.7867 (3.76878) | 2.96877 (2.97645) | 2.97832 (2.87917) | 3.05657 (3.01961) | **Ref. - best achieved.** Hcal cell truncation calib constants. |
 | **(3)** Software compensation (for all clusters in reclustering) | 3.97432 | 3.0473 | 2.81307 | 2.88095 | Same calib constant as for **(1)** |
