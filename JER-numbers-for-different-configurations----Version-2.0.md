@@ -11,3 +11,4 @@ Here are updated JER numbers when using:
 | **(3)** Software compensation (for all clusters in reclustering) | 3.98574 | 3.04699 | 2.81573 | 2.88016 | Same calib constant as for **(1)** |
 | **(4)** Software compensation Software compensation (only for charged cluster inreclustering, neutral PFOs at the end) | 3.97181 | 3.04848 | 2.83115 | 2.90766 | Same calib constant as for **(1)** |
 | **(5)** Software compensation (for all clusters in reclustering, **with** clusterE>10GeV) | 4.05536 | 3.08737 | 2.82107 | 2.91861 | Same calib constant as for **(1)** |
+| **(6)** Software compensation (for all clusters in reclustering, **with** clusterE>3GeV) | 3.97462 | 3.04102 | 2.8124 | 2.88104 | Same calib constant as for **(1)** |
