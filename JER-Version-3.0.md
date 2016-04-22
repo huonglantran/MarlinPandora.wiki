@@ -15,3 +15,5 @@ Here are updated JER numbers when using:
 | **(3)** Software compensation (for all clusters in reclustering) | 3.98574 | 3.04699 | 2.81573 | 2.88016 | Same calib constant as for **(1)** |
 | **(4)** Software compensation for clusterE>10, cluster<10 using ScaleHotHadrons | 3.89989 | 3.00249 | 2.78644 | 2.88382 | Same calib constant as for **(1)** |
 | **(5)** Software compensation for clusterE>10, cluster<10 using CleanClusters&ScaleHotHadrons | 3.87589 | 2.97186 | 2.78343 | 2.86628 | Same calib constant as for **(1)** |
+| **(6)** Software compensation for HCal hits and CleanClusters for ECal hits | 3.73131 | 2.90024 | 2.76173 | 2.86211 | Same calib constant as for **(1)** |
+
